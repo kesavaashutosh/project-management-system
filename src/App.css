@@ -1,0 +1,69 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.action-buttons button {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Edit - Green */
+
+.action-buttons button:first-child span {
+    background: #064e3b;
+    color: #6ee7b7;
+    border: 1px solid #10b981;
+    padding: 6px 16px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.35);
+}
+
+/* Delete - Red */
+
+.action-buttons button:last-child span {
+    background: #581c1c;
+    color: #fca5a5;
+    border: 1px solid #ef4444;
+    padding: 6px 16px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.3);
+}
+
+/* Hover */
+
+.action-buttons button:first-child:hover span {
+    background: #065f46;
+}
+
+.action-buttons button:last-child:hover span {
+    background: #7f1d1d;
+}
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        left: auto;
+        right: 15px;
+        top: 15px;
+    }
+}

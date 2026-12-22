@@ -1,0 +1,327 @@
+
+/* Dashboard Cards */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+    padding: 18px;
+    min-height: 115px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 26px;
+}
+
+/* Charts Layout */
+
+.charts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.chart-box {
+    background: white;
+    padding: 14px;
+    border-radius: 10px;
+    min-width: 0;
+    height: 265px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.chart-box h2 {
+    font-size: 15px;
+    color: #1e293b;
+}
+
+/* Shared Chart Layout */
+
+.status-chart,
+.progress-chart {
+    display: flex;
+    height: 205px;
+    gap: 6px;
+    margin-top: 15px;
+}
+
+.status-y-axis,
+.y-axis {
+    width: 30px;
+    height: 165px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: right;
+    font-size: 10px;
+    color: #64748b;
+}
+
+.status-chart-content,
+.chart-content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Task Status Overview */
+
+.status-plot {
+    height: 165px;
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    border-bottom: 1px solid #94a3b8;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 40px,
+        #e5e7eb 41px
+    );
+}
+
+.status-column {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.status-bar {
+    width: 30px;
+    max-width: 80%;
+    background: linear-gradient(to top, #2446b5, #4388f5);
+    border-radius: 5px 5px 0 0;
+    transition: height 0.3s ease;
+}
+
+.status-x-axis {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    margin-top: 7px;
+    font-size: 10px;
+    text-align: center;
+}
+
+/* Project Progress */
+
+.plot-area {
+    height: 165px;
+    display: flex;
+    justify-content: space-around;
+    gap: 6px;
+    border-bottom: 1px solid #94a3b8;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 40px,
+        #e5e7eb 41px
+    );
+}
+
+.chart-column {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.bar-area {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.chart-bar {
+    width: 28px;
+    max-width: 80%;
+    background: linear-gradient(to top, #2446b5, #4388f5);
+    border-radius: 5px 5px 0 0;
+    min-height: 2px;
+    transition: height 0.3s ease;
+}
+
+.x-axis {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    margin-top: 7px;
+}
+
+.project-label {
+    flex: 1;
+    min-width: 0;
+    font-size: 9px;
+    line-height: 1.2;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Active Projects */
+
+.active-projects {
+    margin-top: 25px;
+}
+
+.active-projects p{
+    margin-top:10px;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #64748b;
+}
+
+/* Progress Bar */
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.progress-bar div {
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #60a5fa);
+    border-radius: 10px;
+}
+
+
+/* Responsive Layout */
+
+@media (max-width: 1000px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .charts {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Mobile Dashboard */
+
+@media (max-width: 650px) {
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card {
+        padding: 14px;
+        min-height: 90px;
+    }
+
+    .card h3 {
+        font-size: 12px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    .charts {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .chart-box {
+        height: 250px;
+        padding: 12px;
+    }
+
+    .status-bar,
+    .chart-bar {
+        max-width: 22px;
+    }
+
+    .project-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .project-card {
+        padding: 18px;
+    }
+
+    .active-projects {
+        margin-top: 20px;
+    }
+    .status-x-axis {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+    font-size: 9px;
+}
+
+.status-x-axis span {
+    text-align: center;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.x-axis {
+    gap: 2px;
+}
+
+.project-label {
+    font-size: 8px;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+}
